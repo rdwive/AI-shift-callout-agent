@@ -1,0 +1,24 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C02",
+ "run": 2,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E07",
+  "shift_id": "S33",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E07",
+    "reason": "Cashier-qualified and available Thu 14:00-22:00. No overlap, 8h that day, and rest is fine (Wed ends 23:00; no Fri or Sat shifts). Goes from 23h to 31h this week, so no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. E07 Grace Liu would go from 23h to 31h this week.\nBen (E02) is out of Thu S33 (cashier 14:00-22:00). Without cover there is no cashier from 20:00 to 22:00, so the shift needs filling.\nE07 is the only eligible candidate. The other cashiers fail on overlap, the 10h daily cap, 10h rest before a Fri 06:00 shift, or minor availability. Please approve before I contact her.",
+  "reply_to_employee": "Thanks for letting us know, Ben. I'm sorry you're dealing with this. Your Thursday evening shift is being passed to the manager to arrange cover. Take care of yourself and your family."
+ }
+}

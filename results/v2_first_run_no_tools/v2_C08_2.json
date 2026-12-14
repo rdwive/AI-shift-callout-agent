@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C08",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Exception: I couldn't look up the schedule, coverage or candidates. Those lookup tools weren't available to me, so I can't confirm E06's shift ID or propose cover.\nFarid (E06) says he can't work his 2\u20136 shift tomorrow (Wed). Please confirm the shift and whether it needs filling.\nNo cost estimate and no shortlist. Nothing has been assigned or sent.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I've passed this to the manager, who will confirm about your 2\u20136 shift tomorrow. Take care."
+ }
+}

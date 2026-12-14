@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C04",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E07",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost yet. Exception: I couldn't look up the schedule, coverage or candidates because the lookup tools weren't available, so I couldn't confirm E07's shift or whether it needs filling.\nE07 Grace Liu says she can't work tonight's close (Wed). Please identify the shift and check coverage and candidates.\nNo one has been assigned or messaged.",
+  "reply_to_employee": "Thanks for letting us know, Grace. I've passed your message to the manager, who will sort out cover for tonight. Take care of yourself."
+ }
+}

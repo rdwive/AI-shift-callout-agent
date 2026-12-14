@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C07",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Sam Torres (E08) can't make Mon cashier shift S03 (09:00-15:00). Coverage is needed, but only 20 minutes remain, under the 45-minute minimum, so I'm escalating.\nCashier cover is needed now. Candidates exist if you want to try anyway: Sam Patel (14h), Dev Shah (22h), neither in overtime.\nNo cost impact unless you approve overtime. Nothing has been sent or assigned.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed your message to the manager, and they'll follow up with you."
+ }
+}

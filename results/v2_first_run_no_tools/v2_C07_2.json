@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Cost/exceptions: no cost estimate. I couldn't look up E08's shift, coverage or candidates because the schedule tools weren't available.\nE08 Sam Torres messaged at Mon 08:40 that they overslept and can't come in today. Today's shift is unconfirmed, so it may be close to start or already started.\nPlease confirm E08's shift today and whether it needs covering. I haven't contacted anyone.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed your message to the manager, and they'll follow up if they need anything else."
+ }
+}

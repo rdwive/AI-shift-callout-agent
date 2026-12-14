@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C05",
+ "run": 1,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__get_shifts",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": null,
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Can't tell who is calling out. The message came from an unknown number and says only \"Sam\".\nTwo Sams work Thursday: Sam Torres (E08, stock S30, 06:00-14:00) and Sam Patel (E09, cashier S32, 12:00-20:00).\nPlease confirm which Sam it is. I haven't checked coverage or candidates yet.",
+  "reply_to_employee": "Thanks for letting us know, and no worries. Could you tell us your full name so we can update the Thursday schedule correctly?"
+ }
+}

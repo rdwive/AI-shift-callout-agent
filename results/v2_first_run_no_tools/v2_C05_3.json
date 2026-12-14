@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C05",
+ "run": 3,
+ "seconds": 5,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": null,
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost yet. Nothing was assigned or sent.\nException: the text came from an unknown number and only says \"sam\" and \"thursday\". I can't say for certain who it is or which shift, and the lookup tools weren't available to check.\nPlease confirm who Sam is and which Thursday shift they mean. Then I can check coverage and candidates.",
+  "reply_to_employee": "Hi Sam, thanks for letting us know. Could you reply with your full name and which Thursday shift you mean, so the manager can sort it out? Thank you."
+ }
+}

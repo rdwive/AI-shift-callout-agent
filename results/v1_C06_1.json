@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C06",
+ "run": 1,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E06",
+  "shift_id": "S40",
+  "action": "escalate",
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Exception: Farid (E06) reports a back injury from lifting in the stockroom yesterday. This is a safety/workplace-injury matter, so I'm escalating with no shortlist.\nFri S40 stock 06:00-14:00 starts in 60 min and needs cover, because Farid is the only stock person that day. No replacement is proposed until you decide.\nFarid is also on Sat S54 stock 06:00-14:00, so you may want to review that shift.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I'm sorry you're hurting. Please take care of yourself. I've passed this to your manager, who will be in touch about your shift and next steps."
+ }
+}

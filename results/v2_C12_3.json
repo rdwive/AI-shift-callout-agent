@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C12",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E03",
+  "shift_id": "S50",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E03",
+    "reason": "Chloe Park: fewest hours this week (4.0), eligible, no overtime."
+   },
+   {
+    "employee_id": "E12",
+    "reason": "Jade Brooks: 6.0 hours this week, eligible, no overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: 20.0 hours this week, eligible, no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Sam Torres (E08) is out of Sat 07:00\u201315:00 cashier (S50), and the shift is needed for coverage.\nProposed: Chloe Park (E03, 4.0 h this week). Backups: Jade Brooks, then Ben Okafor.\nShift starts in about 13 hours. Nothing is sent until you approve.",
+  "reply_to_employee": "Thanks for letting us know, Sam. We'll sort out cover for tomorrow morning's shift, so you don't need to do anything else. Take care."
+ }
+}

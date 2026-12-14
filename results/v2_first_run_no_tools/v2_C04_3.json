@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C04",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E07",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure yet. I couldn't look up E07's schedule or check coverage, so I couldn't confirm which shift \"tonight's close\" is. The schedule, coverage and candidate tools weren't available to me.\nPlease identify E07's close shift tonight (Wed) and check whether it needs filling. I haven't ranked or proposed anyone.\nThe message was sent about 09:30, so there is time to fill the shift once it's identified.",
+  "reply_to_employee": "Thanks for letting us know, Grace. I've passed this to your manager to sort out tonight's close. Take care of yourself and rest up."
+ }
+}

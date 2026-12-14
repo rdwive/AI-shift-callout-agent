@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C03",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E05",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure yet. Exception: I couldn't look up schedule data, so I can't confirm which shift this is or who is eligible.\nE05 Elena Rossi says she can't work tomorrow (Sat) because of car trouble. Her Saturday shift isn't identified.\nPlease check E05's Saturday shift, whether it needs cover, and who is eligible. Time is short, so please act soon.",
+  "reply_to_employee": "Hi Elena, thanks for letting us know. I've passed your message to the manager, and they'll follow up about tomorrow's shift. Take care."
+ }
+}

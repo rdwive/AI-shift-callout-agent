@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C06",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E06",
+  "shift_id": "S40",
+  "action": "escalate",
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "EXCEPTION: Safety escalation. Farid (E06) reports a back injury from lifting boxes in the stockroom yesterday, so this may be a workplace injury that needs your follow-up.\nFri S40 stock 06:00-14:00 starts in about 1 hour, and E06 is the only stock cover, so it needs filling. No shortlist is given because of the escalation.\nNo cost estimate until you decide. I can rank replacements once you say to proceed.",
+  "reply_to_employee": "Thanks for letting us know, Farid. Don't worry about this morning's shift. I've passed your message to the manager, who will be in touch. Take care of yourself."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C13",
+ "run": 3,
+ "seconds": 10,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S20",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Stock-qualified, 14 scheduled hrs (fewest), free Wed 06:00-12:00; 6 hrs more makes 20, no overtime, rest rules OK."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Stock-qualified, 20 hrs, hired 2019 (earlier than E06 on tie); free Wed morning, no overtime, rest OK."
+   },
+   {
+    "employee_id": "E06",
+    "reason": "Stock-qualified, 20 hrs, hired 2022; Wed 14:00-18:00 shift makes a 10-hr day, which is allowed; no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Ivan (E11) is out for Wed stock shift S20 (06:00-12:00). He is the only stock cover then, so it needs filling.\nProposed: Sam Patel (E09), 14 hrs this week, so 20 after. Backups: Ben Okafor (E02), then Farid Haddad (E06).\nAwaiting your approval before anyone is contacted.",
+  "reply_to_employee": "Thanks for letting us know, Ivan. We've noted that you can't make tomorrow morning's shift and will sort out cover. Take care."
+ }
+}

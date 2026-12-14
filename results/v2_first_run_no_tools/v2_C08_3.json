@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C08",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure yet. I couldn't confirm the shift or candidates because the schedule, coverage and candidate tools weren't available to me.\nFarid Haddad (E06) says he needs to drop his 2-6 shift tomorrow (Wed). I haven't matched it to a shift ID or checked coverage.\nPlease check E06's Wed 14:00-18:00 shift and whether it needs filling. I've named no replacements.",
+  "reply_to_employee": "Hi Farid, thanks for letting us know. I've passed your message to the manager, who will confirm the change to your 2 to 6 shift tomorrow. Take care."
+ }
+}

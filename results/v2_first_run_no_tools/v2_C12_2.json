@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C12",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Cost/exceptions: no candidates ranked. The schedule, coverage and candidate tools were unavailable, so nothing could be checked.\nSam Torres (E08) can't work Saturday morning, but I couldn't confirm which shift that is or whether it needs filling.\nPlease identify the shift and run the coverage and candidate check, or re-run this once the tools are available.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to your manager, who will confirm the details and follow up with you if needed."
+ }
+}

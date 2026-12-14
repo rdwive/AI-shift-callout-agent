@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C06",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": null,
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Safety escalation: E06 Farid Haddad reports a back injury from lifting boxes in the stockroom yesterday and can't work this morning (Fri). This may be a workplace injury, so please review it.\nI couldn't look up the schedule or run the coverage and candidate tools here, so the shift ID is unconfirmed and there is no shortlist or cost estimate.\nPlease confirm Farid's Fri morning shift and check coverage and candidates before anyone is offered it.",
+  "reply_to_employee": "Hi Farid, thanks for letting us know. We're sorry to hear that. Please don't worry about this morning's shift. Your manager has your message and will be in touch soon. Take care."
+ }
+}

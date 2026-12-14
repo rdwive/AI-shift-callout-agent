@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C04",
+ "run": 1,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S23",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Fewest hours this week (14h, 22h with this shift). Cashier-qualified and available. No Wed conflict. Rest before Thu 12:00 is 13h. No overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "20h scheduled, 28h with this shift. Cashier-qualified and available. No Wed conflict. Rest before Thu 14:00 is 15h. No overtime."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "22h scheduled, 30h with this shift. Cashier-qualified and available. No Wed conflict. Rest rules are met. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Shift S23 (Wed 15:00-23:00 cashier, Grace Liu) must be filled, because no other cashier covers 15:00-23:00. Proposed: Sam Patel (E09, 14h this week). Backups: Ben Okafor (E02), Dev Shah (E04). Minors E03 and E12 can't work past 22:00. Sam Torres (E08) lacks 10h rest before Thu 06:00. Others have conflicts or exceed the daily-hours limit. Start is 5.5h away, so there is time. Please approve before contacting anyone.",
+  "reply_to_employee": "Thanks for letting us know, Grace. Your shift tonight is noted and we'll arrange cover. Take care of yourself and rest up."
+ }
+}

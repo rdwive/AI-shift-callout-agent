@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C13",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E11",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Exception: I couldn't confirm E11's shift. The schedule, coverage and candidate lookup tools weren't available to me, so I have no shift ID, no coverage check and no candidate ranking.\nIvan Petrov (E11) says he can't work his stock shift Wed morning. Please confirm the shift in the schedule.\nNo cost estimate. I haven't proposed anyone, and nobody has been contacted.",
+  "reply_to_employee": "Hi Ivan, thanks for letting us know. I've passed your message to the manager, and they'll follow up if they need anything else. Take care."
+ }
+}

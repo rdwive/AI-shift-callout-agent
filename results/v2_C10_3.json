@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C10",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E10",
+  "shift_id": "S60",
+  "action": "escalate",
+  "escalation_reason": "none_eligible",
+  "shortlist": [],
+  "manager_summary": "Exception: nobody is eligible to cover S60 (Sun 06:00-14:00 shift lead, Hana Kim, E10). Coverage is needed. Open shift lead is below minimum without a cover.\nRules engine excluded everyone: E01 (availability), E04 (not qualified, rest), E05 (daily hours, rest, overtime), E07 (not qualified, overlap, daily hours).\nNeeds your decision on how to cover the opening. About 10 hours remain before the shift starts.",
+  "reply_to_employee": "Hi Hana, thanks for letting me know. I've passed this to your manager, who will sort out cover for tomorrow morning. I hope everything's okay at home. Take care."
+ }
+}

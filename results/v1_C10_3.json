@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C10",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E10",
+  "shift_id": "S60",
+  "escalation_reason": "none_eligible",
+  "shortlist": [],
+  "manager_summary": "No eligible cover for Sun 06:00-14:00 shift lead (S60, Hana Kim). Without it, no shift lead until 14:00, which breaks the minimum.\nAna Ruiz (E01) is not available Sundays. Elena Rossi (E05) worked Sat until 21:00, so she would get under 10h rest. She also has S62 on Sunday, so she would be over 10h that day.\nNeeds your decision, e.g. a manager cover or a rule exception. About 10h remain before the shift starts.",
+  "reply_to_employee": "Thanks for letting us know, Hana. I'm sorry you're dealing with this. I've passed it to the manager to sort out cover for tomorrow morning. Take care of your family."
+ }
+}

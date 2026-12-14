@@ -1,0 +1,31 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C11",
+ "run": 2,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E09",
+  "shift_id": "S04",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Fewest weekly hours (14.0), no rule conflicts."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Next in ranking (22.0 hrs), no rule conflicts."
+   }
+  ],
+  "manager_summary": "No overtime cost or exceptions. Grace Liu (E07) is out of Mon 13:00\u201320:00 cashier shift S04, and coverage is needed.\nProposed: Sam Patel (E09, 14.0 hrs this week). Backup: Dev Shah (E04, 22.0 hrs).\nAwaiting your approval before anyone is contacted.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We've noted that you can't make your 1 o'clock shift today, and the manager will sort out cover. Take care of yourself."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C03",
+ "run": 2,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__find_employee",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E05",
+  "shift_id": "S51",
+  "action": "escalate",
+  "escalation_reason": "overtime_only",
+  "shortlist": [
+   {
+    "employee_id": "E01",
+    "reason": "Only candidate who passes every rule except overtime (R6). She has 31 hours this week, and this 10-hour shift would put her over 40. Needs your approval."
+   }
+  ],
+  "manager_summary": "Overtime needed: Elena Rossi (E05) called out of Sat 11:00-21:00 shift lead (S51). Coverage is needed.\nNobody is eligible without overtime. Only Ana Ruiz (E01, 31h this week) is available, and she would go over 40h. Hana Kim (E10) is excluded for rest (R5) and overtime (R6).\nPlease approve Ana on overtime, or decide another option.",
+  "reply_to_employee": "Hi Elena, thanks for letting us know. I've passed this to your manager, who will sort out cover for tomorrow's shift. Take care."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C10",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E10",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs your review: I couldn't look up the schedule, coverage or candidates because those tools weren't available to me.\nSender looks like E10 Hana Kim, who can't open Sunday morning. I can't confirm which shift that is, so I haven't proposed anyone.\nPlease confirm E10's Sunday opening shift and check coverage and candidates.",
+  "reply_to_employee": "Hi Hana, thanks for letting us know. I've passed this to your manager, who will sort out the opening shift. Take care of your family."
+ }
+}

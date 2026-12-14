@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure and no candidates: I couldn't look up the schedule or run the eligibility check, because the lookup tools (shift lookup, check_coverage, list_candidates) weren't available to me.\nE08 Sam Torres says they overslept and can't come in today (Mon, message at 08:40). I couldn't confirm which shift that is or whether it needs filling.\nPlease identify Sam's shift today and check the start time. If it starts within 45 minutes, it is too late to fill.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed your message to the manager, who will follow up if anything else is needed."
+ }
+}

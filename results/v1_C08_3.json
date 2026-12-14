@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C08",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "no_fill",
+  "employee_id": "E06",
+  "shift_id": "S21",
+  "escalation_reason": "none",
+  "shortlist": [],
+  "manager_summary": "No cost: Farid Haddad (E06) is dropping Wed 14:00-18:00 stock (S21), and no replacement is needed.\nStock minimum only applies 06:00-14:00, and this shift is entirely outside that window, so removing it breaks no minimum.\nNote: Wed stock coverage already ends at 12:00 (S20), leaving 12:00-14:00 uncovered. That gap is unrelated to this callout.",
+  "reply_to_employee": "Thanks for letting us know, Farid. Your Wednesday 2-6 shift is noted, pending the manager's approval, and you're all set. Take care!"
+ }
+}

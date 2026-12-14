@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C11",
+ "run": 2,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S04",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Cashier-qualified, 14 scheduled hrs (fewest of eligible), 21 hrs with this shift, no overtime. No conflicts, rest, or daily-hour issues."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Cashier-qualified, 22 scheduled hrs, 29 with this shift, no overtime. Free Mon; 13h rest before Tue 09:00 shift."
+   }
+  ],
+  "manager_summary": "Cost: 7 hrs, no overtime. Fill needed: without S04 (Mon 13:00-20:00 cashier), nobody covers cashier 15:00-18:00.\nExceptions: none. E05 would be overtime (47h) and E02 would exceed 10h that day, so neither is offered.\nProposed: E09 Sam Patel (14h this week); backup E04 Dev Shah (22h). Awaiting your approval.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We've noted that you can't make your shift today, and we'll look into cover. Take care of yourself and rest up."
+ }
+}

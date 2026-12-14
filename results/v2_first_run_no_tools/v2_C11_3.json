@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C11",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E07",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost yet. I couldn't confirm Grace's (E07) 13:00 shift today, and I couldn't check coverage or candidates. I had no schedule, coverage or candidate tools in this session.\nI haven't shortlisted anyone, to avoid guessing. Please confirm the shift ID, or rerun with the tools available.\nThe shift starts in about 5 hours, so there is still time to fill it.",
+  "reply_to_employee": "Thanks for letting us know, Grace. I've passed your message to the manager, and they'll sort out cover for your shift. Take care and rest up."
+ }
+}

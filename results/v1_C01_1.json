@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C01",
+ "run": 1,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E04",
+  "shift_id": "S11",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Cashier-qualified and free Tue 09:00-17:00. Fewest scheduled hours this week (14h), so 22h with this shift and no overtime. Rest rules are met."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Cashier-qualified and free. 20h scheduled, so 28h with this shift and no overtime. Rest rules are met."
+   },
+   {
+    "employee_id": "E08",
+    "reason": "Cashier-qualified and free. 22h scheduled, so 30h with this shift and no overtime. Rest rules are met."
+   }
+  ],
+  "manager_summary": "No overtime cost for any of the three candidates. No exceptions: 1h50m remain before the 09:00 start.\nDev Shah (E04) is out of Tue cashier shift S11 (09:00-17:00). It needs cover because no other cashier is on until Jade starts at 16:00.\nOffer in this order: Sam Patel (E09), Ben Okafor (E02), Sam Torres (E08). Nothing is sent until you approve.",
+  "reply_to_employee": "Thanks for letting us know, Dev. We'll sort out cover for your shift today. Take care of yourself and rest up."
+ }
+}

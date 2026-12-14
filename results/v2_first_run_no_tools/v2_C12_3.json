@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C12",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs your review: E08 Sam Torres can't work Saturday morning (message sent Fri 18:00). Cost is unknown.\nI couldn't look up the schedule, coverage or candidates, so I can't confirm the shift, whether it needs filling, or who is eligible.\nPlease confirm Sam's Saturday morning shift. Then I can check coverage and rank candidates.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to your manager, who will confirm the details with you. We appreciate the heads-up."
+ }
+}

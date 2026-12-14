@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C07",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "action": "escalate",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Too late to auto-fill: Sam Torres (E08) called out of Mon cashier S03 (09:00-15:00), which starts in 20 min (<45 min rule).\nCashier cover is needed: with S03 gone, nobody is on cashier from 09:00 to 13:00 (S04 starts 13:00).\nPlease decide on cover yourself. No candidates are shortlisted and nothing has been sent.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to the manager, who will follow up if needed. Take care."
+ }
+}

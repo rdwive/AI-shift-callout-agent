@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C11",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__find_employee",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S04",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: eligible, fewest hours this week (14.0), no overtime."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Dev Shah: eligible, 22.0 hours this week, no overtime."
+   }
+  ],
+  "manager_summary": "Grace Liu (E07) can't work Mon 13:00-20:00 cashier (S04). Coverage is needed, so the shift must be filled.\nProposed: Sam Patel (E09, 14h this week), no overtime. Backup: Dev Shah (E04, 22h).\nThe shift starts in 5 hours, so please approve soon.",
+  "reply_to_employee": "Thanks for letting us know, Grace. I'm sorry you're not feeling well. The manager has your message and will follow up with you."
+ }
+}

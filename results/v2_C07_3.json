@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "action": "escalate",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Too late to fill: Sam Torres (E08) called out of today's cashier shift S03 (09:00\u201315:00) at 08:40, only 20 minutes before start.\nCoverage check says the shift is needed (cashier minimum would be missed), so it needs your decision now.\nNo candidates were shortlisted because policy requires escalation.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to your manager, who will follow up if needed."
+ }
+}

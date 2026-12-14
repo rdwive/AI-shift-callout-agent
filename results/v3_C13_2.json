@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C13",
+ "run": 2,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E11",
+  "shift_id": "S20",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: fewest hours this week (14.0), eligible, no overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: 20.0 hrs, earliest hire date among the 20-hour tie, eligible."
+   },
+   {
+    "employee_id": "E06",
+    "reason": "Farid Haddad: 20.0 hrs, eligible, no overtime."
+   }
+  ],
+  "manager_summary": "Ivan Petrov (E11) can't work stock Wed 06:00\u201312:00 (S20). Coverage is needed, and it starts in about 10 hours.\nCost: no overtime. Top pick is Sam Patel (E09, 14 hrs), then Ben Okafor (E02) and Farid Haddad (E06).\nNo exceptions. Please approve an offer to E09.",
+  "reply_to_employee": "Hi Ivan, thanks for letting us know. I've passed your message to the manager, who will follow up with you."
+ }
+}

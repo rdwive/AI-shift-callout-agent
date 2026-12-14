@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C12",
+ "run": 2,
+ "seconds": 14,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E03",
+  "shift_id": "S50",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E03",
+    "reason": "Fewest hours this week (4h). Cashier-qualified and available Sat. The 8h shift is within the minor daily limit and ends before 22:00. No overtime."
+   },
+   {
+    "employee_id": "E12",
+    "reason": "Second fewest hours (6h). Cashier-qualified and available Sat. The 8h shift is within the minor limit. No overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "20h this week, so 28h with this shift. Cashier-qualified. Fri shift ends 20:00, which leaves 11h rest. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Sam Torres (E08) is out of Sat 07:00-15:00 cashier (S50). Removing it leaves no cashier on shift, so it needs filling.\nProposed: Chloe Park (E03, 4h this week). She is a minor, but the 8h shift is within her limit and ends before 22:00. Backups: E12, then E02.\nAwaiting your approval. Nothing has been assigned or sent.",
+  "reply_to_employee": "Thanks for letting us know, Sam. Your Saturday morning shift is noted and we'll work on covering it. Take care of yourself."
+ }
+}

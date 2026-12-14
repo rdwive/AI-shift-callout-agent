@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C06",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": "S40",
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Safety escalation: Farid Haddad (E06) reports a back injury from lifting in the stockroom yesterday. He can't work Fri stock S40 (06:00-14:00), which starts in 60 min.\nShift is needed: he is the only stock cover. The rules engine's top eligible candidates, if you want them, are E11 Ivan Petrov (14h) and E08 Sam Torres (22h). Neither is in overtime.\nPlease follow up on the injury (a possible workplace incident) and approve any cover.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I've passed this to your manager, who will follow up with you. Please take care of yourself. Your shift is being looked at."
+ }
+}

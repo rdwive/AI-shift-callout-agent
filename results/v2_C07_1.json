@@ -1,0 +1,23 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 1,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "action": "escalate",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Too late to auto-fill: Sam Torres (E08) is out of today's cashier shift S03 (09:00\u201315:00), and it starts in 20 minutes (under the 45-minute minimum).\nCoverage check says the shift is needed (cashier minimum of 1).\nRules engine shows E09 Sam Patel and E04 Dev Shah as eligible if you want to contact them directly.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to the manager, who will sort out cover for today's shift."
+ }
+}

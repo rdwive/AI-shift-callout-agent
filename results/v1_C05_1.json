@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C05",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": null,
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Can't tell who is calling out: the text says \"Sam\" from an unknown number, and two employees match. Sam Torres (E08) has Thu S30 stock 06:00-14:00. Sam Patel (E09) has Thu S32 cashier 12:00-20:00.\nNo shortlist yet, because the shift and role decide who is eligible and whether it needs filling.\nPlease confirm which Sam it is. I can then rank replacements.",
+  "reply_to_employee": "Hi Sam, thanks for letting us know, and no worries. Could you send your last name so we can update the schedule correctly? Thank you!"
+ }
+}

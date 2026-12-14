@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C11",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E07",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure: the schedule and candidate lookup tools were not available to me, so I could not confirm the shift, coverage or candidates.\nGrace Liu (E07) says she can't work her 1 o'clock shift today (Mon). I could not match it to a shift ID.\nPlease check her shift and coverage by hand. The shift starts at about 13:00, so there is time to fill it.",
+  "reply_to_employee": "Hi Grace, thanks for letting us know. I've passed this to your manager, who will sort out cover for your shift. Take care of yourself and rest up."
+ }
+}

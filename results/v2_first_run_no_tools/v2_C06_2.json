@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C06",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": null,
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Safety escalation: E06 Farid Haddad reports a back injury from lifting boxes in the stockroom yesterday and can't work this morning. Shift not identified: I had no schedule or coverage tools, so I haven't checked coverage or candidates. No shortlist.\nPlease follow up on the workplace injury. Please also confirm which shift is affected and arrange cover. Shift starts soon, so time may be short.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I'm sorry you're hurting. I've passed your message to the manager, who will follow up with you. Please take care of yourself."
+ }
+}

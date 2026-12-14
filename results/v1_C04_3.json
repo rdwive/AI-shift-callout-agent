@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C04",
+ "run": 3,
+ "seconds": 11,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E09",
+  "shift_id": "S23",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Fewest scheduled hours (14). No overtime (22 after). Rest before Thu 12:00 shift is 13h."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "20 scheduled hours (28 after, no overtime). Rest before Thu 14:00 shift is 15h."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "22 scheduled hours (30 after, no overtime). No shift Tue night or Thu."
+   }
+  ],
+  "manager_summary": "Cost: no overtime. Grace Liu (E07) is out of Wed S23 cashier 15:00-23:00, and it needs cover because no other cashier is on after 15:00.\nProposed: Sam Patel (E09), who has the fewest hours (14, 22 after). Backups are Ben Okafor (E02) and Dev Shah (E04).\nExceptions: none. Minors (E03, E12) can't work past 22:00. E01, E05 and E10 would exceed 10 hours that day. E08 would get under 10 hours of rest before Thu 06:00.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We'll arrange cover for tonight's shift. Take care of yourself and rest up."
+ }
+}

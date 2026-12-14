@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C01",
+ "run": 1,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E04",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Exception: I had no schedule, coverage or candidate lookup tools this session, so I could not confirm E04's 09:00 shift today or whether it needs filling. No cost estimate.\nE04 Dev Shah called out sick for a 09:00 shift. That is about 110 minutes away, so it is urgent.\nPlease identify the shift, check coverage, and run the candidate ranking by hand.",
+  "reply_to_employee": "Hi Dev, thanks for letting us know. I've passed this to your manager so they can sort out cover. Take care and rest up."
+ }
+}

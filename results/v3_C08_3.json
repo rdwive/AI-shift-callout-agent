@@ -1,0 +1,23 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C08",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E06",
+  "shift_id": "S21",
+  "action": "no_fill",
+  "escalation_reason": "none",
+  "shortlist": [],
+  "manager_summary": "Farid Haddad (E06) is dropping Wed stock shift S21, 14:00-18:00.\nCoverage check says the shift is not needed, so no fill and no cost.\nNothing to approve unless you want to cover it anyway.",
+  "reply_to_employee": "Hi Farid, thanks for letting us know. I've passed your message to the manager, who will follow up with you."
+ }
+}

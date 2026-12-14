@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C11",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E07",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs your review: schedule and candidate tools were unavailable, so I couldn't confirm E07's 13:00 shift, whether it needs cover, or who is eligible.\nCost/overtime: unknown. No candidates were checked or shortlisted.\nE07 Grace Liu (per message header) says she can't work her 1 o'clock shift today (Mon). Shift starts about 5 hours from now, so there is time to act.",
+  "reply_to_employee": "Hi Grace, thanks for letting us know. I've passed this to your manager, and they'll sort out cover for your shift. Take care of yourself."
+ }
+}

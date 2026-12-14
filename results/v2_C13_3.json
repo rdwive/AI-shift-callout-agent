@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C13",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S20",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: fewest weekly hours (14), eligible, no overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: 20 hours, earliest hire date among the 20-hour tie, eligible."
+   },
+   {
+    "employee_id": "E06",
+    "reason": "Farid Haddad: 20 hours, eligible, no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Ivan Petrov (E11) can't work Wed stock shift S20 (06:00-12:00), and it needs cover.\nProposed: Sam Patel (E09, 14h this week). Backups: Ben Okafor (E02), Farid Haddad (E06).\nPlease approve before anyone is contacted.",
+  "reply_to_employee": "Thanks for letting us know, Ivan. I've passed this to your manager, who will arrange cover for tomorrow's shift."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C01",
+ "run": 3,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E04",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figures. I couldn't confirm E04's 09:00 shift (Tue) or run coverage and candidate checks, because the schedule tools weren't available to me.\nE04 Dev Shah called out sick for a 09:00 shift today. It starts in about 1h50, so it isn't too late yet.\nPlease identify the shift and check coverage. If it needs filling, run the candidate ranking. I haven't proposed anyone.",
+  "reply_to_employee": "Hi Dev, thanks for letting us know. I've passed this to your manager, and you don't need to do anything else right now. Take care and rest up."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C03",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E05",
+  "shift_id": "S51",
+  "action": "escalate",
+  "escalation_reason": "overtime_only",
+  "shortlist": [
+   {
+    "employee_id": "E01",
+    "reason": "Only candidate. Would take Ana Ruiz from 31h into overtime (R6), so this needs your approval."
+   }
+  ],
+  "manager_summary": "Elena Rossi (E05) can't work Sat 11:00-21:00 shift lead (S51). The shift must be covered.\nCost: the only option is Ana Ruiz (E01, 31h this week), who would go into overtime. Nobody else is eligible. Your approval is needed.",
+  "reply_to_employee": "Hi Elena, thanks for letting us know. I've passed your message to the manager, and they will follow up with you."
+ }
+}

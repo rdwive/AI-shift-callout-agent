@@ -1,0 +1,23 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C10",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E10",
+  "shift_id": "S60",
+  "action": "escalate",
+  "escalation_reason": "none_eligible",
+  "shortlist": [],
+  "manager_summary": "Hana Kim (E10) can't work Sun 06:00\u201314:00 shift lead (S60); the shift is needed to meet minimum staffing.\nNo eligible or overtime candidates: the others checked are excluded by role, availability, rest, overlap or daily-hours rules.\nNeeds your decision on how to cover the opening shift (starts in about 10 hours).",
+  "reply_to_employee": "Hi Hana, thanks for letting us know. I've passed your message to the manager, who will follow up with you. Take care of your family."
+ }
+}

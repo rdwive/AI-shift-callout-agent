@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C01",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E04",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Exception: I couldn't look up E04's 09:00 shift today (Tue). The schedule, coverage and candidate tools weren't available to me, so I haven't picked a shift or candidates.\nCost: unknown until the shift is confirmed and candidates are ranked.\nPlease confirm E04's shift, then check coverage and run the candidate list. The shift starts in about 110 minutes.",
+  "reply_to_employee": "Hi Dev, thanks for letting us know. I've passed this on to your manager. Take care of yourself and rest up."
+ }
+}

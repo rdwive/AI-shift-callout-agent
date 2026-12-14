@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C13",
+ "run": 2,
+ "seconds": 11,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E09",
+  "shift_id": "S20",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Fewest scheduled hours this week (14h); stock-qualified, available and no rest or overlap conflicts. No overtime (20h after)."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "20h this week, tied with E06 but hired earlier (2019); stock-qualified, no conflicts, no overtime (26h after)."
+   },
+   {
+    "employee_id": "E06",
+    "reason": "20h this week, hired 2022; stock-qualified. Would work Wed 06:00-12:00 and 14:00-18:00 (10h, within the daily limit). No overtime (26h after)."
+   }
+  ],
+  "manager_summary": "No overtime cost. Ivan (E11) is out of Wed S20 stock 06:00-12:00; no one else covers stock until 14:00, so it needs filling.\nTop pick: Sam Patel (E09, 14h this week), then Ben Okafor (E02), then Farid Haddad (E06).\nNo exceptions; 10h until the shift starts.",
+  "reply_to_employee": "Thanks for letting us know, Ivan. We've noted that you can't make tomorrow morning's stock shift, and we'll work on getting it covered. Take care."
+ }
+}

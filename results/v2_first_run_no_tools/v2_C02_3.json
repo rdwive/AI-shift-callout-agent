@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C02",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E02",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs your attention: I couldn't look up the schedule, coverage or candidates, because those tools weren't available to me in this session. So I can't confirm Ben's (E02) Thursday evening shift ID or whether it needs filling.\nNo cost or overtime figures and no shortlist. Please check the shift and run coverage and candidates.\nThe message cites a family emergency, with no injury or safety issue mentioned.",
+  "reply_to_employee": "Thanks for letting us know, Ben. I'm sorry you're dealing with a family emergency. I've passed this to your manager, who will follow up about the shift. Take care."
+ }
+}

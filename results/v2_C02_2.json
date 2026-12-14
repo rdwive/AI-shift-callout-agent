@@ -1,0 +1,27 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C02",
+ "run": 2,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E07",
+  "shift_id": "S33",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E07",
+    "reason": "Only eligible candidate: Grace Liu, 23h this week, no rule conflicts, no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Only one eligible candidate, so there is no backup.\nBen Okafor (E02) can't work Thu 14:00-22:00 cashier (S33). Coverage check says the shift must be filled.\nProposed: Grace Liu (E07), 23h this week. Awaiting your approval.",
+  "reply_to_employee": "Thanks for letting us know, Ben. I'm sorry you're dealing with this. We'll sort out cover for your Thursday evening shift, so you don't need to worry about it. Take care."
+ }
+}

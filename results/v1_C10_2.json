@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C10",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E10",
+  "shift_id": "S60",
+  "action": "escalate",
+  "escalation_reason": "none_eligible",
+  "shortlist": [],
+  "manager_summary": "Exception: no eligible cover for Hana Kim's Sun 06:00-14:00 shift lead shift (S60). It must be filled, because no other shift lead is on from 06:00 to 14:00.\nOnly E01 and E05 are shift-lead qualified. E01 is unavailable Sunday. E05 would work 15h on Sunday (S62 14-21) and would have only 9h rest after Sat S51 ends 21:00.\nNeeds your decision, e.g. approve an exception or find other cover.",
+  "reply_to_employee": "Thanks for letting me know, Hana. I'm sorry you're dealing with this. I've passed it to the manager to sort out cover for tomorrow morning. Take care of your family."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C04",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E07",
+  "shift_id": "S23",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: fewest hours this week (14.0), no rule conflicts."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: 20.0 hours this week, no rule conflicts."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Dev Shah: 22.0 hours this week, no rule conflicts."
+   }
+  ],
+  "manager_summary": "No overtime cost: all three candidates are eligible with no exceptions.\nGrace Liu (E07) is out of tonight's Wed 15:00\u201323:00 cashier close (S23), and coverage is needed.\nSuggest asking Sam Patel (E09) first, then Ben Okafor (E02), then Dev Shah (E04). Please approve.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We'll find cover for tonight's close. Take care and rest up."
+ }
+}

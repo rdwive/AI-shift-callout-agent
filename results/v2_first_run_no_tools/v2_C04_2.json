@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C04",
+ "run": 2,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E07",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Cost: none yet, because no replacement was chosen. Exception: I couldn't look up the schedule, coverage or candidate data, so I couldn't confirm Grace Liu's (E07) close shift tonight (Wed) or whether it needs filling.\nPlease confirm the shift and check coverage and candidates. The shift is tonight's close, so time is short.",
+  "reply_to_employee": "Hi Grace, thanks for letting us know. I've passed this to your manager, who will sort out tonight's close. Take care and rest up."
+ }
+}

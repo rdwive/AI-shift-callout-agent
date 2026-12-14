@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C11",
+ "run": 3,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E07",
+  "shift_id": "S04",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Cashier-qualified and free Mon 13:00-20:00. Fewest scheduled hours this week (14h, so 21h with this shift). No overtime and rest rules are met."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Cashier-qualified and free Mon 13:00-20:00. 22h scheduled this week (29h with this shift). No overtime, and 13h rest before Tue 09:00."
+   }
+  ],
+  "manager_summary": "No overtime cost. Recommend E09 (Sam Patel, 14h \u2192 21h) for Mon S04 13:00-20:00 cashier; E04 is the backup.\nS04 needs filling: without it Mon has no cashier from 15:00 to 18:00.\nExcluded: E05 (would be overtime), E02 (11h that day), E01, E08 and E10 (overlapping shifts), E03 and E12 (minors, available only from 15:00).",
+  "reply_to_employee": "Thanks for letting us know, Grace. We've got your 1 o'clock shift today and the manager will arrange cover. Take care of yourself and rest up."
+ }
+}

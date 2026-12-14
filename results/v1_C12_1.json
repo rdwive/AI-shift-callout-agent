@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C12",
+ "run": 1,
+ "seconds": 15,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E03",
+  "shift_id": "S50",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E03",
+    "reason": "Qualified cashier, available Sat 06:00-23:59, 4 scheduled hrs this week (fewest), 12 hrs after. Minor, but the 8-hr shift ends at 15:00, within the 8-hr daily cap and before 22:00."
+   },
+   {
+    "employee_id": "E12",
+    "reason": "Qualified cashier, available Sat, 6 scheduled hrs this week, 14 hrs after. Minor, but the 8-hr shift is within limits. No conflicts."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Qualified cashier, available Sat, 20 scheduled hrs this week, 28 hrs after. Fri shift ends 20:00, so 11 hrs of rest before 07:00. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost if E03 covers. E03 and E12 are minors, but the shift fits the 8-hr and 22:00 limits. E02 is the next non-minor.\nSam Torres (E08) is out of Sat 07:00-15:00 cashier (S50). It needs filling because nobody else covers cashier then.\nProposed: E03 Chloe Park (fewest hrs, 4). Backups: E12, then E02. Nothing is sent until you approve.",
+  "reply_to_employee": "Thanks for letting us know, Sam. We've noted that you can't make tomorrow morning's shift, and we'll work on getting it covered. Take care of yourself."
+ }
+}

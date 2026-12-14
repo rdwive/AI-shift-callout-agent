@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C05",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__get_shifts",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": null,
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost yet. I can't tell who sent this. It came from an unknown number and is signed \"Sam\", and two employees match, Sam Torres and Sam Patel. Both are scheduled Thursday.\nI haven't checked coverage or candidates because the shift is uncertain. I've asked the sender for their full name.\nPlease confirm who it is, or wait for their reply.",
+  "reply_to_employee": "Thanks for letting us know. Could you please send me your full name so I can pass your message to the manager? The manager has your message and will follow up."
+ }
+}

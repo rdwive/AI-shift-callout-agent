@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C13",
+ "run": 1,
+ "seconds": 12,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E11",
+  "shift_id": "S20",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Stock-qualified, fewest hours this week (14h, 20h with this shift). Free Wed morning, rest rules met, no overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Stock-qualified, 20h this week (26h with this shift). Tied with E06 on hours, but hired earlier (2019). No conflicts or overtime."
+   },
+   {
+    "employee_id": "E06",
+    "reason": "Stock-qualified, 20h this week (26h with this shift). Already works Wed 14:00-18:00, so the day totals 10h, which is within the limit. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost: every shortlisted candidate stays well under 40h. No exceptions.\nIvan (E11) can't work Wed 06:00-12:00 stock (S20). It must be filled, because no other stock shift covers 06:00-14:00 that day.\nSuggested order: E09 (14h), E02 (20h), E06 (20h). E02 ranks ahead of E06 on hire date.",
+  "reply_to_employee": "Thanks for letting us know, Ivan. We'll look for cover for your Wednesday morning stock shift. Take care of yourself."
+ }
+}

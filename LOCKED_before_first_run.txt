@@ -1,0 +1,9 @@
+8cf2a4b3cf7a93f2d0a4e7adda2ccf0dce36cc8e2da9b638cb2c2cc9b10da1d5  answer_key.json
+36262efa531c0224db2a18f52bf9a979631645c62c0a913442aa6f96f5fa28cd  data.json
+5d3d26659fb0e53990fef757420e963d25530bf9d33e7d08cd20736dc498d404  scenarios.json
+5cf800cfa4039b7e0b21ff5306e854a50fd40b7942ec8e20d3aac27daeb9a9fd  rules.py
+Sun Dec  6 00:54:11 PST 2026
+
+Note added Dec 14 2026, for publication: in data.json only the "note" and "store" labels were reworded (to name the
+fictional chain, Fernbrook Market), so its hash no longer matches the line above. No employee, shift, rule or policy changed.
+The answer key, scenarios and rules engine still match their hashes.

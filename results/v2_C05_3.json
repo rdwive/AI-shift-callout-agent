@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C05",
+ "run": 3,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__get_shifts",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": null,
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Unclear caller: the text came from an unknown number, and \"Sam\" could be Sam Torres (E08) or Sam Patel (E09). Both work Thursday.\nE08 has S30 (stock, 06:00-14:00). E09 has S32 (cashier, 12:00-20:00).\nNo shortlist yet. Please confirm who sent it, and I'll check coverage and candidates for that shift.",
+  "reply_to_employee": "Thanks for letting us know, Sam. Could you reply with your full name so we log the right Thursday shift? Your manager will follow up shortly."
+ }
+}

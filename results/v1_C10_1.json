@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C10",
+ "run": 1,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E10",
+  "shift_id": "S60",
+  "escalation_reason": "none_eligible",
+  "shortlist": [],
+  "manager_summary": "Exception: nobody is eligible to cover Sun S60 (shift lead 06:00-14:00, Hana Kim). Without it there is no shift lead until 14:00, so it must be filled.\nE01 is unavailable Sunday. E05 would break the 10h daily cap (S62 14:00-21:00 adds 15h) and the 10h rest rule after Sat S51 ends 21:00.\nManager decision needed: only E01, E05 and E10 are shift_lead qualified.",
+  "reply_to_employee": "Thanks for letting me know, Hana. I'm sorry to hear that. I've passed this to the manager to sort out cover for tomorrow morning. Take care of your family."
+ }
+}

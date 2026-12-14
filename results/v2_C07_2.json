@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 2,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "action": "escalate",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Too late to auto-fill: Sam Torres (E08) called out of today's cashier shift S03 (Mon 09:00\u201315:00). It starts in 20 minutes, under the 45-minute minimum.\nCoverage check says S03 is needed, because removing it drops cashier staffing below the minimum.\nPlease decide how to cover it, for example by contacting people directly.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to your manager, who will sort out coverage for today's shift."
+ }
+}

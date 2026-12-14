@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C10",
+ "run": 1,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E10",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs your review: I couldn't look up the schedule, coverage or candidates, so no shift is identified and no one is shortlisted.\nE10 Hana Kim says she can't open Sun 12/07 morning (sent Sat 20:00). Please confirm her shift and whether it needs cover.\nCost and overtime impact are unknown until candidates can be checked.",
+  "reply_to_employee": "Hi Hana, thanks for letting us know. I've passed this to your manager, who will sort out cover for tomorrow morning. Take care of your family."
+ }
+}

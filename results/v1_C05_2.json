@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C05",
+ "run": 2,
+ "seconds": 5,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": null,
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Unclear request: \"Sam\" texted from an unknown number to say they can't work Thursday. No cost yet.\nTwo Sams work Thursday: Sam Torres (E08, stock S30 06:00-14:00) and Sam Patel (E09, cashier S32 12:00-20:00).\nPlease confirm which Sam it is, and I'll then check coverage and rank replacements.",
+  "reply_to_employee": "Thanks for letting us know, and sorry you can't make it. So we can sort out Thursday, could you reply with your full name? Your manager will follow up shortly."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C08",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E06",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost estimate yet. I couldn't look up the schedule, coverage or candidates because the lookup tools (including list_candidates and check_coverage) weren't available to me in this session.\nE06 Farid Haddad (sender) says he can't work his 2-6 shift tomorrow (Wed). I couldn't confirm the shift ID, so I haven't checked coverage or candidates.\nPlease confirm E06's Wed 14:00-18:00 shift and run the coverage and candidate check, or re-run me with the tools enabled.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I've passed your message to the manager, and they'll follow up about tomorrow's 2 to 6 shift. Take care."
+ }
+}

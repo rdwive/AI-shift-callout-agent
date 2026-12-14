@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C05",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": null,
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Can't tell who is calling out. The message is from an unknown number and signed only \"Sam\", and there are two Sams with Thursday shifts. No cost yet, and no shortlist until this is confirmed.\nSam Torres (E08) has S30, stock, 06:00-14:00. Sam Patel (E09) has S32, cashier, 12:00-20:00.\nPlease confirm which Sam it is, or approve the reply below asking for their full name. Thursday is tomorrow, so the 06:00 stock shift is time-sensitive.",
+  "reply_to_employee": "Hi Sam, thanks for letting us know about Thursday, and no worries. Could you tell us your full name so we can update the right schedule? Thank you!"
+ }
+}

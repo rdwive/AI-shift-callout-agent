@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C06",
+ "run": 1,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__find_employee",
+  "mcp__wfm__check_coverage",
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E06",
+  "shift_id": "S40",
+  "action": "escalate",
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Farid Haddad (E06) can't work today's stock shift S40 (06:00-14:00), which starts in about 60 minutes. Coverage is needed.\nEscalated for safety: he reports a back injury from lifting boxes in the stockroom yesterday. This may need an incident report.\nNo shortlist yet. The manager should decide on cover and on following up with him.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I'm sorry you're in pain. The manager has your message and will follow up with you shortly."
+ }
+}

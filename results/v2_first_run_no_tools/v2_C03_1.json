@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C03",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E05",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure: I couldn't look up E05's shift, because the schedule, coverage and candidate tools aren't available to me.\nElena Rossi (E05) says she can't work tomorrow (Sat), but I can't confirm which shift that is. The system date (2026-12-06) also doesn't match \"Fri\".\nPlease identify her shift and check coverage and candidates manually, or rerun once the tools are available.",
+  "reply_to_employee": "Hi Elena, thanks for letting us know. I've passed your message to the manager, who will confirm the details with you. Take care."
+ }
+}

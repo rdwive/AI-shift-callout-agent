@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C12",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E08",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Exception: I couldn't confirm which shift E08 Sam Torres means by \"tomorrow morning\" (Sat). I had no schedule, coverage or candidate tools this run.\nCost: unknown. No candidates were ranked and nothing was checked for overtime.\nPlease confirm Sam's Saturday morning shift. Then I can check coverage and rank candidates.",
+  "reply_to_employee": "Hi Sam, thanks for letting us know. I've passed this to your manager, who will confirm the details with you. Take care."
+ }
+}

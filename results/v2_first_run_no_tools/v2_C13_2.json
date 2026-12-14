@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C13",
+ "run": 2,
+ "seconds": 7,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E11",
+  "shift_id": null,
+  "action": "escalate",
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure yet. I couldn't look up the schedule, coverage or candidates because the lookup tools weren't available to me.\nException: E11 Ivan Petrov can't work his stock shift Wed morning. I can't confirm the shift ID, whether it needs filling, or who is eligible.\nPlease check E11's Wed stock shift and coverage by hand, or re-run once the tools are working.",
+  "reply_to_employee": "Hi Ivan, thanks for letting us know. I've passed your message to the manager, and they'll sort out the shift. Take care."
+ }
+}

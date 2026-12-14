@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C01",
+ "run": 2,
+ "seconds": 9,
+ "tool_calls": [
+  "mcp__wfm__find_employee",
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E09",
+  "shift_id": "S11",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: fewest hours this week (14), no rule conflicts."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: 20 hours this week, no rule conflicts."
+   },
+   {
+    "employee_id": "E08",
+    "reason": "Sam Torres: 22 hours this week, no rule conflicts."
+   }
+  ],
+  "manager_summary": "No overtime cost. Sam Patel (E09, 14h this week) would take the shift.\nDev Shah (E04) called out of the Tue 09:00-17:00 cashier shift (S11). Coverage check says it needs filling.\nBackups in order: Ben Okafor (E02), Sam Torres (E08). Please approve before anyone is contacted.",
+  "reply_to_employee": "Thanks for letting us know, Dev. Take care of yourself. We'll arrange cover for your shift today."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C12",
+ "run": 3,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E03",
+  "shift_id": "S50",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E03",
+    "reason": "Cashier, free Sat 07-15 (8h, within the minor 8h limit, ends before 22:00). Fewest weekly hours (4h, so 12h with this shift). No overtime."
+   },
+   {
+    "employee_id": "E12",
+    "reason": "Cashier, free Sat 07-15 (8h, within the minor limit). 6h scheduled this week, so 14h with this shift. No overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Cashier, free Sat 07-15. Fri shift ends 20:00, which leaves 11h rest. 20h scheduled, so 28h with this shift. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Sam Torres (E08) is out for Sat S50 (cashier 07:00-15:00), and it must be filled because no other cashier covers Sat 07-15.\nRecommend Chloe Park (E03, 4h this week). She is a minor, and the 8h shift ends before 22:00. Backups: Jade Brooks (E12), Ben Okafor (E02).\nRuled out: E04 (16h that day), E05 (overlap), E09 (8h rest), E10 (overtime).",
+  "reply_to_employee": "Thanks for letting us know, Sam. We've noted that you can't work Saturday morning and will arrange cover. Take care."
+ }
+}

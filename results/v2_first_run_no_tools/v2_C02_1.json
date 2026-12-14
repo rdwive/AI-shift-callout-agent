@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C02",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E02",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "Needs manager: I can't confirm which shift this is. The schedule, coverage and candidate tools weren't available to me, so I made no shortlist.\nBen Okafor (E02) says he can't work his evening shift tomorrow (Thu), family emergency. Please confirm the shift ID.\nNo cost or overtime check was run. Nothing has been assigned or sent.",
+  "reply_to_employee": "Thanks for letting us know, Ben. I'm sorry you're dealing with this. I've passed it to your manager, and they'll sort out cover. Take care of what you need to."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C07",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": "S03",
+  "escalation_reason": "too_late",
+  "shortlist": [],
+  "manager_summary": "Escalation: too late. Sam Torres (E08) is out of Mon cashier shift S03 (09:00-15:00), and it starts in 20 minutes (the policy needs 45 or more).\nShift needs cover: with Sam out, no cashier is on from 09:00 to 13:00 (Grace starts at 13:00). Please arrange cover directly.\nNo shortlist is given, and no one has been contacted.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed your message to the manager, who will sort out cover for today's shift."
+ }
+}

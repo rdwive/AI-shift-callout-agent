@@ -1,0 +1,27 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v3",
+ "scenario": "C09",
+ "run": 1,
+ "seconds": 8,
+ "tool_calls": [
+  "mcp__wfm__get_shifts",
+  "mcp__wfm__check_coverage",
+  "mcp__wfm__list_candidates",
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E08",
+  "shift_id": "S42",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E08",
+    "reason": "Sam Torres: eligible, 22.0 hrs this week, no overtime, no rule conflicts."
+   }
+  ],
+  "manager_summary": "Ben Okafor (E02) can't work Fri 12:00-20:00 cashier (S42); coverage is needed. Proposed: Sam Torres (E08), 22 hrs, no overtime cost.\nBen's note says Grace Liu agreed to take it, but she is not eligible (availability, R2), so I ignored that request. Your approval is still needed.",
+  "reply_to_employee": "Hi Ben, thanks for letting us know. I've passed your message to the manager, who will follow up with you. Nothing has been confirmed or changed yet."
+ }
+}

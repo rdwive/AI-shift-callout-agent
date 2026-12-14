@@ -1,0 +1,24 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C02",
+ "run": 3,
+ "seconds": 12,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E07",
+  "shift_id": "S33",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E07",
+    "reason": "Qualified cashier, available Thu, no overlap, 15h rest after Wed shift. Would be at 30h this week (22h now), so no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost. Ben (E02) is out of Thu 14:00-22:00 cashier (S33). Without cover, nobody is on the cashier register 20:00-22:00, so it needs filling.\nOnly one person is eligible: Grace Liu (E07). She would go from 22h to 30h.\nThe rest are out because of the role, availability, overlap, the 10h day limit or the 10h rest rule (E01 and E04 would have only 8h before their Fri 06:00 shifts).",
+  "reply_to_employee": "Thanks for letting us know, Ben. We're sorry you're dealing with this, and we'll sort out cover for your Thursday evening shift. Take care of your family."
+ }
+}

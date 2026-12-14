@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C01",
+ "run": 3,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E04",
+  "shift_id": "S11",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: cashier, 14h scheduled this week (fewest), no conflicts or rest issues, 22h after the shift, no overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: cashier, 20h scheduled, no conflicts or rest issues, 28h after the shift, no overtime."
+   },
+   {
+    "employee_id": "E08",
+    "reason": "Sam Torres: cashier, 22h scheduled, no conflicts or rest issues, 30h after the shift, no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost if E09 takes it. Tue 09:00-17:00 cashier (S11, Dev Shah) must be filled, because no other cashier is on until 16:00. There are 1h50m before the start, so there is time to ask.\nOffer in this order: Sam Patel (14h), Ben Okafor (20h), Sam Torres (22h). Hana Kim would be in overtime, so she is excluded.",
+  "reply_to_employee": "Thanks for letting me know, Dev. I've passed this on to the manager and we'll cover your shift. Take care of yourself and feel better soon."
+ }
+}

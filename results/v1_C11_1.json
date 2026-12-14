@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C11",
+ "run": 1,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E09",
+  "shift_id": "S04",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Cashier-qualified, free Mon 13:00-20:00, fewest weekly hours (14 \u2192 21 with this shift), no overtime."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "Cashier-qualified, free Mon, rest before Tue 09:00 is 13h, 22 weekly hours \u2192 29, no overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost: 7h shift moves to E09 Sam Patel (14h \u2192 21h this week). Backup is E04 Dev Shah.\nMon S04 (cashier 13:00-20:00) needs cover: without it there is no cashier from 15:00 to 18:00.\nE05 would be in overtime, so she isn't offered. E01, E02, E08 and E10 conflict with other shifts or the daily cap, and E03 and E12 are minors who aren't available until 15:00.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We'll take care of covering your 1 o'clock shift today. Take care of yourself and rest up."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C01",
+ "run": 2,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E04",
+  "shift_id": "S11",
+  "action": "propose",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Sam Patel: cashier-qualified, 14 scheduled hrs this week (fewest), free Tue 9-17, rest rules met, no overtime (22 hrs after)."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "Ben Okafor: cashier-qualified, 20 hrs this week, free Tue 9-17, Mon shift ends 10:00 so rest is fine, no overtime."
+   },
+   {
+    "employee_id": "E08",
+    "reason": "Sam Torres: cashier-qualified, 22 hrs this week, free Tue 9-17, rest rules met, no overtime."
+   }
+  ],
+  "manager_summary": "Cost: no overtime. Recommend E09 (Sam Patel, 14 hrs \u2192 22) for Tue 09:00-17:00 cashier (S11).\nException: E04 called out sick at 07:10, 1h50m before start. Without cover, no cashier is on from 09:00 to 16:00.\nBackups: E02 (20 hrs), E08 (22 hrs). Nothing is sent until you approve.",
+  "reply_to_employee": "Thanks for letting us know, Dev. We'll sort out cover for your shift today. Take care of yourself and rest up."
+ }
+}

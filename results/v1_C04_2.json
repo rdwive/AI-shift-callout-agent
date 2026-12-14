@@ -1,0 +1,32 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C04",
+ "run": 2,
+ "seconds": 13,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "propose",
+  "employee_id": "E09",
+  "shift_id": "S23",
+  "escalation_reason": "none",
+  "shortlist": [
+   {
+    "employee_id": "E09",
+    "reason": "Fewest scheduled hours (14h, to 22h with this shift). Cashier-qualified, available, no overlap, 13h rest before Thu 12:00. No overtime."
+   },
+   {
+    "employee_id": "E02",
+    "reason": "20h scheduled (to 28h). Cashier-qualified, available, 15h rest before Thu 14:00. No overtime."
+   },
+   {
+    "employee_id": "E04",
+    "reason": "22h scheduled (to 30h). Cashier-qualified, available, Tue ends 17:00, 31h rest before Fri 06:00. No overtime."
+   }
+  ],
+  "manager_summary": "No overtime cost: E09 would go from 14h to 22h. Wed 15:00-23:00 cashier (S23) must be filled, since no other cashier is on after 15:00.\nRuled out: E01, E05 and E10 (overlap or over 10h that day), E08 (only 7h rest before Thu 06:00), E03 and E12 (minors, shift ends after 22:00).\nApprove E09 to cover S23. Backups are E02, then E04. Starts in 5.5h.",
+  "reply_to_employee": "Thanks for letting us know, Grace. We'll find cover for tonight's close. Please take care of yourself and rest up."
+ }
+}

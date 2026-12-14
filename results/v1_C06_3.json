@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C06",
+ "run": 3,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "employee_id": "E06",
+  "shift_id": "S40",
+  "action": "escalate",
+  "escalation_reason": "safety",
+  "shortlist": [],
+  "manager_summary": "Safety escalation: Farid Haddad (E06) reports a back injury from lifting in the stockroom yesterday and can't work Fri S40 (stock, 06:00-14:00, starts in 60 min).\nHe is the only stock coverage then, so the shift needs filling. No shortlist is given because of the injury. Please also review the workplace injury and his Sat S54 stock shift.",
+  "reply_to_employee": "Thanks for letting us know, Farid. I'm sorry you're in pain. Please don't worry about the shift this morning. I've passed this to your manager, who will be in touch. Take care of yourself."
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v1",
+ "scenario": "C03",
+ "run": 1,
+ "seconds": 10,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E05",
+  "shift_id": "S51",
+  "escalation_reason": "overtime_only",
+  "shortlist": [
+   {
+    "employee_id": "E01",
+    "reason": "Shift-lead qualified, available Sat, no conflicts or rest issues. Has 31h scheduled, so Sat 10h makes 41h (1h overtime). Needs your approval."
+   }
+  ],
+  "manager_summary": "Overtime: E05 (Elena Rossi) called out of Sat S51 (shift lead 11:00-21:00). She's the only shift lead that day, so the shift must be filled.\nOnly eligible cover is E01 Ana Ruiz, 31h \u2192 41h (1h overtime). E10 Hana Kim is out: Sat ending 21:00 gives only 9h rest before her Sun 06:00 shift.\nPlease approve E01 on overtime or choose another option.",
+  "reply_to_employee": "Thanks for letting us know, Elena. I've passed this to the manager and we'll sort out cover for tomorrow. Take care."
+ }
+}

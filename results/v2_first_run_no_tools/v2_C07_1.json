@@ -1,0 +1,19 @@
+{
+ "model": "claude-sonnet-5-5",
+ "version": "v2",
+ "scenario": "C07",
+ "run": 1,
+ "seconds": 6,
+ "tool_calls": [
+  "StructuredOutput"
+ ],
+ "output": {
+  "action": "escalate",
+  "employee_id": "E08",
+  "shift_id": null,
+  "escalation_reason": "unclear_request",
+  "shortlist": [],
+  "manager_summary": "No cost figure yet. I couldn't confirm E08's shift today (Mon), and I couldn't check coverage or candidates.\nThe schedule, coverage and candidate lookup tools weren't available in this session, so I didn't guess a shift or a replacement.\nPlease confirm which shift E08 Sam Torres is missing today. Time is short, so check how long remains before it starts.",
+  "reply_to_employee": "Thanks for letting us know, Sam. I've passed this to your manager, who will follow up if anything else is needed."
+ }
+}
